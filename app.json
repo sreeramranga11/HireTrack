@@ -1,0 +1,14 @@
+{
+  "expo": {
+    "name": "HireTrack",
+    "slug": "hiretrack",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#F6F8FB"
+    },
+    "assetBundlePatterns": ["**/*"]
+  }
+}
